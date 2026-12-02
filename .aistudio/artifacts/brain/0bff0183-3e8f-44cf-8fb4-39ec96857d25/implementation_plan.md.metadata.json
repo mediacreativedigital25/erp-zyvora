@@ -1,0 +1,6 @@
+{
+  "summary":  "Revisi rencana arsitektur dan implementasi platform Zyvora Enterprise ERP dengan integrasi penuh mesin dokumen Carbone (carbone.io) untuk pencetakan faktur (PDF/DOCX) dan ekspor laporan (XLSX/PDF) multi-tenant.",
+  "updatedAt":  "2026-11-21T12:21:34.137014928Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}
