@@ -1,0 +1,6 @@
+{
+  "name": "Zyvora Enterprise ERP",
+  "description": "Multi-tenant, multi-branch, multi-line-of-business, and multi-domain Enterprise ERP platform for Services, Bookings, and Physical Goods with Carbone reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
